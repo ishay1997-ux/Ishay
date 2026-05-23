@@ -1,0 +1,6 @@
+{
+  "name": "קחון פרומפטר",
+  "description": "פרומפטר מילים, מטרונום וטיפים לקחון לנגנים זמרים",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
